@@ -1,0 +1,9 @@
+- Login to AWS Management Console
+- Click on EC2 service
+- "Launch instance"
+- I choose "Amazon Linux 2 AMI (HVM), SSD Volume Type : 64-bit (x86). We don't need anything extra really.
+- I chose t3.medium. 4G RAM, 2 CPUs, EBS (Elastic Block Store) for persistent storage
+- On-demand pricing seems to be the cheapest
+- Extra storage: 64 gigs of general purpose SSD (gp2)
+- When creating the instance, make a keypair for SSH access
+  - To SSH: `ssh -i <pathtopemfile> ec2-user@<ipaddress>`
