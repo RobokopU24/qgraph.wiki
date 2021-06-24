@@ -30,3 +30,7 @@ https://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html
 - `git clone https://github.com/NCATS-Gamma/qgraph.git`
 - `cd qgraph`
 - `docker-compose -f docker-compose.base.yml -f docker-compose.dev.yml up --build`
+- Back in AWS, go to main instance page, click on the security tab, and click on the security groups list item
+- Down in inbound rules, click on "Edit inbound rules"
+- Click "Add rule" and choose "HTTP", source "Anywhere"
+- Click "Save rules"
